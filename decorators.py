@@ -12,7 +12,7 @@ def log_call(func):
 
 
 def measure_time(func):
-    """Декоратор для обычных (sync) функций."""
+
     @wraps(func)
     def wrapper(*args, **kwargs):
         start = time.perf_counter()
@@ -24,7 +24,7 @@ def measure_time(func):
 
 
 def measure_time_async(func):
-    """Декоратор для async-функций."""
+
     @wraps(func)
     async def wrapper(*args, **kwargs):
         start = time.perf_counter()
